@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gatefusion"
+version = "0.1.0"
+description = "Visual-inertial estimation from gate corners or mapped points with rolling shutter and sensor timing"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+fast = ["numba>=0.59"]
+dev = ["pytest>=7", "matplotlib>=3.7"]
+
+[project.scripts]
+gatefusion = "gatefusion.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gatefusion*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: extended Monte Carlo consistency test"]
