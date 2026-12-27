@@ -77,6 +77,10 @@ $$
 
 Here $t_d$ is center exposure minus image stamp and $t_r$ is bottom exposure minus top exposure, both in seconds. Set `tr=0` for a global shutter. Each projection uses constant velocity and angular rate about the center exposure. The [lens model](gatefusion/camera.py) maps $X_c$ to pixels.
 
+![Corner timing](docs/corners.svg)
+
+*Figure 3. The blue markers show corner indices in `GateObs.uv`. The [simulated camera](gatefusion/synth.py) scans from bottom to top. In this frame at 13 m/s, corner 2 is exposed 5.78 ms before corner 0.*
+
 **Association and update.** For each detection with at least two visible corners, the [matcher](gatefusion/match.py) tries both faces of each candidate gate. It ranks the stacked pixel residual $e$ by
 
 $$

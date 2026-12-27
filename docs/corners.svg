@@ -1,0 +1,49 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="444" viewBox="0 0 1000 444" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#152330">
+  <title>Gate corners and row exposure times</title>
+  <desc>Corner indices run clockwise from zero. In this simulated image the bottom corner, 2, is exposed 5.78 ms before corner 0.</desc>
+  <!-- demo_course(T=5, speed=13), gate 1, stamp 0.07 + 1/30 s.
+       Truth.detections uses four row iterations. Each edge has 12 equal world intervals.
+       Image coordinates map to (28 + 0.75 u, 52 + 0.75 v). Time in ms maps to 760 + 32 (t + 11). -->
+  <rect width="1000" height="444" fill="white"/>
+  <g text-anchor="middle">
+    <text x="268" y="32">Camera image (640 × 480 px)</text>
+    <text x="760" y="32">Exposure relative to image stamp (ms)</text>
+  </g>
+  <rect x="28" y="52" width="480" height="360" fill="#f5f9fc" stroke="#152330" stroke-width="1.6"/>
+  <g stroke="#152330" stroke-width="1.6" fill="none">
+    <path d="M600 52H920V412H600Z"/>
+    <path d="M600 52v8m64 -8v8m64 -8v8m64 -8v8m64 -8v8m64 -8v8
+             M600 412v-8m64 8v-8m64 8v-8m64 8v-8m64 8v-8m64 8v-8"/>
+    <path d="M632 52v5m64 -5v5m64 -5v5m64 -5v5m64 -5v5
+             M632 412v-5m64 5v-5m64 5v-5m64 5v-5m64 5v-5"/>
+  </g>
+  <g text-anchor="middle" font-size="18">
+    <text x="600" y="435">−16</text><text x="664" y="435">−14</text>
+    <text x="728" y="435">−12</text><text x="792" y="435">−10</text>
+    <text x="856" y="435">−8</text><text x="920" y="435">−6</text>
+  </g>
+  <path d="M28 232H920" stroke="#7b8994" stroke-width="1.5" stroke-dasharray="10 5"/>
+  <text x="44" y="222" fill="#495b6b" font-size="18">Center row</text>
+  <path d="M204.11 154.37H825.55M289.96 254.98H740.60M124.47 292.05H709.29M225.59 373.50H640.51"
+        stroke="#5b7892" fill="none" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M204.11,154.37 212.07,163.67 219.97,172.90 227.78,182.03 235.46,191.02 243.00,199.85 250.36,208.48 257.53,216.88 264.48,225.05 271.21,232.95 277.71,240.57 283.96,247.92
+           289.96,254.98 284.85,264.81 279.64,274.75 274.34,284.77 268.97,294.84 263.55,304.93 258.10,315.00 252.62,325.02 247.15,334.98 241.70,344.82 236.27,354.55 230.90,364.11
+           225.59,373.50 218.16,368.51 210.50,363.20 202.59,357.57 194.47,351.60 186.14,345.30 177.63,338.66 168.97,331.68 160.18,324.36 151.29,316.73 142.35,308.78 133.40,300.55
+           124.47,292.05 130.24,280.61 136.26,269.00 142.50,257.26 148.94,245.44 155.55,233.60 162.30,221.79 169.17,210.06 176.13,198.46 183.13,187.05 190.15,175.87 197.15,164.96Z"
+        stroke="#154e9b" stroke-width="5" fill="none"/>
+  <path d="M912 52L608 412" stroke="#ba2925" stroke-width="2.4"/>
+  <g fill="#154e9b" stroke="white" stroke-width="2">
+    <circle cx="204.11" cy="154.37" r="15"/><circle cx="289.96" cy="254.98" r="15"/>
+    <circle cx="225.59" cy="373.50" r="15"/><circle cx="124.47" cy="292.05" r="15"/>
+  </g>
+  <g fill="white" text-anchor="middle" font-weight="bold">
+    <text x="204" y="161">0</text><text x="290" y="262">1</text>
+    <text x="226" y="380">2</text><text x="124" y="299">3</text>
+  </g>
+  <g fill="#ba2925">
+    <circle cx="825.55" cy="154.37" r="5"/><circle cx="740.60" cy="254.98" r="5"/>
+    <circle cx="640.51" cy="373.50" r="5"/><circle cx="709.29" cy="292.05" r="5"/>
+    <text x="838" y="161">−8.95</text><text x="753" y="262">−11.61</text>
+    <text x="653" y="380">−14.73</text><text x="722" y="299">−12.58</text>
+  </g>
+</svg>
